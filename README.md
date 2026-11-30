@@ -24,7 +24,7 @@ npm pack
 Install the generated `.tgz` in a NestJS project using its actual path:
 
 ```sh
-npm install /path/to/nestjs-pino-kit-0.1.0.tgz
+npm install /path/to/nestjs-pino-kit-0.1.1.tgz
 ```
 
 ## Connect to NestJS

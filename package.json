@@ -1,7 +1,10 @@
 {
   "name": "nestjs-pino-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reusable NestJS Pino logging configuration",
+  "repository": { "type": "git", "url": "git+https://github.com/thinker-amir/nestjs-pino-kit.git" },
+  "homepage": "https://github.com/thinker-amir/nestjs-pino-kit#readme",
+  "bugs": { "url": "https://github.com/thinker-amir/nestjs-pino-kit/issues" },
   "type": "commonjs",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
